@@ -6,7 +6,7 @@
   "packageManager": "pnpm@12.16.1",
   "scripts": {
     "dev": "pnpm -r --parallel dev",
-    "build": "pnpm -r build",
+    "build": "pnpm --filter @sahayasetu/shared build && pnpm --filter @sahayasetu/server build && pnpm --filter @sahayasetu/client build",
     "lint": "pnpm --filter @sahayasetu/shared build && eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

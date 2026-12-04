@@ -27,6 +27,7 @@ export function createApp(env: AppEnv, deps: AppDependencies = {}): Express {
   const prisma = deps.prisma ?? getPrismaClient();
 
   app.disable('x-powered-by');
+  app.set('trust proxy', 1);
 
   app.use(
     helmet({
