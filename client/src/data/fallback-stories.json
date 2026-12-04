@@ -1,0 +1,41 @@
+[
+  {
+    "id": "20000000-0000-4000-8000-000000000001",
+    "title": {
+      "en": "Asking for help before final semester exams (Composite story, names changed)"
+    },
+    "bodyMd": {
+      "en": "Composite story, names changed. During her second year, Ananya stopped sleeping well before lab assessments and kept telling herself everyone else was coping fine. Talking to a senior and calling a verified helpline helped her realise she did not have to carry exam pressure in silence. With small study routines and campus counselling sessions, things gradually felt manageable again."
+    },
+    "contentWarning": false,
+    "reviewedBy": "editorial-seed",
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000002",
+    "title": {
+      "en": "Finding footing after moving to a new hostel (Composite story, names changed)"
+    },
+    "bodyMd": {
+      "en": "Composite story, names changed. Moving cities for college left Rohan feeling invisible in crowded lecture halls. He started with two small habits: a 10-minute evening walk and texting one friend back home honestly. When low days stretched into weeks, booking a first conversation with a counsellor gave him a safe space to sort through homesickness."
+    },
+    "contentWarning": false,
+    "reviewedBy": "editorial-seed",
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000003",
+    "title": {
+      "en": "When a friend checked in gently (Composite story, names changed)"
+    },
+    "bodyMd": {
+      "en": "Composite story, names changed. Meera spent weeks cancelling plans because every small task felt exhausting. One afternoon a classmate simply sat beside her and asked, \"No rush to explain, I just wanted to check how your week has been.\" Feeling heard without judgement gave Meera the courage to speak with her family and connect with professional support."
+    },
+    "contentWarning": true,
+    "reviewedBy": "editorial-seed",
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-03"
+  }
+]

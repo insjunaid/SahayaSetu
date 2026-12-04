@@ -1,0 +1,184 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum HelplineCategory {
+  GENERAL
+  STUDENT
+  SUICIDE_PREVENTION
+  WOMEN
+  CHILD
+  SUBSTANCE
+  ELDERLY
+  EMERGENCY
+}
+
+enum HelplineStatus {
+  ACTIVE
+  INACTIVE
+  NEEDS_REVIEW
+}
+
+enum TipCategory {
+  EXAM_STRESS
+  SLEEP
+  ANXIETY
+  LONELINESS
+  GENERAL
+}
+
+enum ContentStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum AdminRole {
+  ADMIN
+  EDITOR
+}
+
+model Helpline {
+  id             String               @id @default(uuid()) @db.Uuid
+  slug           String               @unique
+  name           Json
+  description    Json
+  phonePrimary   String               @map("phone_primary")
+  phoneAlt       String[]             @default([]) @map("phone_alt")
+  whatsapp       String?
+  website        String?
+  email          String?
+  category       HelplineCategory
+  is24x7         Boolean              @default(false) @map("is_24x7")
+  hoursText      String?              @map("hours_text")
+  languages      String[]
+  states         String[]
+  operatedBy     String               @map("operated_by")
+  sourceUrl      String               @map("source_url")
+  lastVerifiedAt DateTime             @map("last_verified_at") @db.Date
+  verifiedBy     String               @map("verified_by")
+  status         HelplineStatus       @default(NEEDS_REVIEW)
+  priority       Int                  @default(100)
+  createdAt      DateTime             @default(now()) @map("created_at")
+  updatedAt      DateTime             @updatedAt @map("updated_at")
+  reports        VerificationReport[]
+
+  @@index([status])
+  @@index([is24x7])
+  @@index([category])
+  @@index([states], type: Gin)
+  @@index([languages], type: Gin)
+  @@map("helplines")
+}
+
+model MythFact {
+  id        String        @id @default(uuid()) @db.Uuid
+  myth      Json
+  fact      Json
+  sourceUrl String?       @map("source_url")
+  order     Int           @default(0)
+  status    ContentStatus @default(PUBLISHED)
+  createdAt DateTime      @default(now()) @map("created_at")
+  updatedAt DateTime      @updatedAt @map("updated_at")
+
+  @@index([status, order])
+  @@map("myth_facts")
+}
+
+model Tip {
+  id             String        @id @default(uuid()) @db.Uuid
+  category       TipCategory
+  title          Json
+  bodyMd         Json          @map("body_md")
+  whenToSeekHelp Json?         @map("when_to_seek_help")
+  order          Int           @default(0)
+  status         ContentStatus @default(PUBLISHED)
+  createdAt      DateTime      @default(now()) @map("created_at")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+
+  @@index([status, category, order])
+  @@map("tips")
+}
+
+model Story {
+  id             String        @id @default(uuid()) @db.Uuid
+  title          Json
+  bodyMd         Json          @map("body_md")
+  contentWarning Boolean       @default(false) @map("content_warning")
+  reviewedBy     String        @map("reviewed_by")
+  status         ContentStatus @default(DRAFT)
+  publishedAt    DateTime?     @map("published_at")
+  createdAt      DateTime      @default(now()) @map("created_at")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+
+  @@index([status, publishedAt])
+  @@map("stories")
+}
+
+model Article {
+  id        String        @id @default(uuid()) @db.Uuid
+  slug      String        @unique
+  title     Json
+  bodyMd    Json          @map("body_md")
+  type      String
+  status    ContentStatus @default(PUBLISHED)
+  createdAt DateTime      @default(now()) @map("created_at")
+  updatedAt DateTime      @updatedAt @map("updated_at")
+
+  @@index([status, type])
+  @@map("articles")
+}
+
+model Quote {
+  id        String        @id @default(uuid()) @db.Uuid
+  text      Json
+  author    String?
+  status    ContentStatus @default(PUBLISHED)
+  createdAt DateTime      @default(now()) @map("created_at")
+  updatedAt DateTime      @updatedAt @map("updated_at")
+
+  @@index([status])
+  @@map("quotes")
+}
+
+model AdminUser {
+  id           String     @id @default(uuid()) @db.Uuid
+  email        String     @unique
+  passwordHash String     @map("password_hash")
+  role         AdminRole  @default(EDITOR)
+  createdAt    DateTime   @default(now()) @map("created_at")
+  auditLogs    AuditLog[]
+
+  @@map("admin_users")
+}
+
+model AuditLog {
+  id        String    @id @default(uuid()) @db.Uuid
+  adminId   String    @map("admin_id") @db.Uuid
+  admin     AdminUser @relation(fields: [adminId], references: [id])
+  action    String
+  entity    String
+  entityId  String    @map("entity_id")
+  diff      Json
+  createdAt DateTime  @default(now()) @map("created_at")
+
+  @@index([entity, entityId])
+  @@index([createdAt])
+  @@map("audit_logs")
+}
+
+model VerificationReport {
+  id         String   @id @default(uuid()) @db.Uuid
+  helplineId String   @map("helpline_id") @db.Uuid
+  helpline   Helpline @relation(fields: [helplineId], references: [id])
+  reason     String
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@index([helplineId])
+  @@map("verification_reports")
+}

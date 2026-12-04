@@ -1,0 +1,48 @@
+{
+  "name": "sahayasetu-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SahayaSetu — Mental Health Helpline Directory & Awareness Website for students in India",
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm --filter @sahayasetu/shared build && eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm --filter @sahayasetu/shared build && pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:e2e": "playwright test -c e2e/playwright.config.ts",
+    "db:generate": "pnpm --filter @sahayasetu/server db:generate",
+    "db:migrate": "pnpm --filter @sahayasetu/server db:migrate",
+    "db:migrate:deploy": "pnpm --filter @sahayasetu/server db:migrate:deploy",
+    "db:seed": "pnpm --filter @sahayasetu/server db:seed",
+    "export-fallback": "pnpm --filter @sahayasetu/server export-fallback",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs,cjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,css,md,yaml,yml}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.10.0",
+    "eslint": "^9.15.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.14",
+    "husky": "^9.1.7",
+    "jsdom": "^25.0.1",
+    "lint-staged": "^15.2.10",
+    "prettier": "^3.4.1",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.15.0",
+    "vitest": "^2.1.6"
+  }
+}

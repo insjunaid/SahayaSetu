@@ -1,0 +1,86 @@
+[
+  {
+    "id": "aaaa1111-1111-4111-8111-111111111111",
+    "category": "EXAM_STRESS",
+    "title": {
+      "en": "Steadying yourself during exam stress",
+      "hi": "परीक्षा के तनाव में खुद को शांत रखना",
+      "kn": "ಪರೀಕ್ಷಾ ಒತ್ತಡದಲ್ಲಿ ಮನಸ್ಸನ್ನು ಶಾಂತವಾಗಿರಿಸಿಕೊಳ್ಳುವುದು"
+    },
+    "bodyMd": {
+      "en": "Break large chapters into small 25-minute study chunks followed by a 5-minute rest away from screens. Protect your sleep before cramming—memory consolidates while you rest. Share how you feel with a trusted friend or teacher, and try a gentle 4-6 breath before opening the paper.",
+      "hi": "बड़े अध्यायों को 25 मिनट के छोटे हिस्सों में बांटें और हर हिस्से के बाद स्क्रीन से दूर 5 मिनट विश्राम लें। रटने से पहले अपनी नींद की रक्षा करें — आराम के दौरान याददाश्त मजबूत होती है। किसी भरोसेमंद दोस्त या शिक्षक से बात करें और पेपर से पहले 4-6 श्वास लें।",
+      "kn": "ದೊಡ್ಡ ಅಧ್ಯಾಯಗಳನ್ನು 25 ನಿಮಿಷಗಳ ಸಣ್ಣ ಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸಿ ಮತ್ತು ಪ್ರತಿ ಭಾಗದ ನಂತರ ಪರದೆಯಿಂದ ದೂರ 5 ನಿಮಿಷ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ. ನಿದ್ರೆಯನ್ನು ತ್ಯಾಗ ಮಾಡಬೇಡಿ — ವಿಶ್ರಾಂತಿಯಲ್ಲಿ ನೆನಪು ಗಟ್ಟಿಯಾಗುತ್ತದೆ. ನಂಬಿಕಸ್ತ ಸ್ನೇಹಿತರು ಅಥವಾ ಶಿಕ್ಷಕರೊಂದಿಗೆ ಮಾತನಾಡಿ."
+    },
+    "whenToSeekHelp": {
+      "en": "Reach out to a counsellor or helpline if you feel frequent panic, hopelessness, or find yourself unable to get through daily tasks.",
+      "hi": "यदि आपको बार-बार घबराहट, निराशा महसूस हो या दैनिक काम करना कठिन लगे, तो काउंसलर या हेल्पलाइन से संपर्क करें।",
+      "kn": "ಪದೇ ಪದೇ ಆತಂಕ, ನಿರಾಶೆ ಅಥವಾ ದೈನಂದಿನ ಕೆಲಸಗಳನ್ನು ಮಾಡಲು ಕಷ್ಟವಾಗುತ್ತಿದ್ದರೆ ಕೌನ್ಸಿಲರ್ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    },
+    "order": 1,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "bbbb2222-2222-4222-8222-222222222222",
+    "category": "SLEEP",
+    "title": {
+      "en": "Gentle habits for steadier sleep",
+      "hi": "बेहतर और शांत नींद के लिए सरल आदतें",
+      "kn": "ನಿಯಮಿತ ನಿದ್ರೆಗಾಗಿ ಸೌಮ್ಯ ಅಭ್ಯಾಸಗಳು"
+    },
+    "bodyMd": {
+      "en": "Keep a steady wake-up time even on weekends. Dim screens 30 to 60 minutes before bed, ease off late-day caffeine, and give yourself a simple wind-down cue like stretching, reading, or listening to quiet music.",
+      "hi": "सप्ताहांत में भी जागने का समय नियमित रखें। सोने से 30 से 60 मिनट पहले स्क्रीन बंद करें, देर शाम कैफीन कम करें और हल्की स्ट्रेचिंग, किताब या शांत संगीत की आदत डालें।",
+      "kn": "ವಾರಾಂತ್ಯದಲ್ಲೂ ಒಂದೇ ಸಮಯಕ್ಕೆ ಏಳುವ ಅಭ್ಯಾಸ ಇಟ್ಟುಕೊಳ್ಳಿ. ಮಲಗುವ 30 ರಿಂದ 60 ನಿಮಿಷಗಳ ಮೊದಲು ಪರದೆಗಳನ್ನು ಆಫ್ ಮಾಡಿ, ಸಂಜೆ ಕೆಫೀನ್ ಕಡಿಮೆ ಮಾಡಿ ಮತ್ತು ಶಾಂತ ಸಂಗೀತ ಅಥವಾ ಓದುವ ಮೂಲಕ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ."
+    },
+    "whenToSeekHelp": {
+      "en": "Consider speaking with a doctor or counsellor if poor sleep lasts for several weeks or affects your focus and mood.",
+      "hi": "यदि खराब नींद कई हफ्तों तक बनी रहे या आपकी एकाग्रता और मूड को प्रभावित करे, तो डॉक्टर या काउंसलर से बात करें।",
+      "kn": "ಕಳಪೆ ನಿದ್ರೆ ಹಲವು ವಾರಗಳವರೆಗೆ ಮುಂದುವರಿದರೆ ಅಥವಾ ನಿಮ್ಮ ಗಮನ ಮತ್ತು ಮನಸ್ಥಿತಿಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಿದರೆ ವೈದ್ಯರು ಅಥವಾ ಕೌನ್ಸಿಲರ್ ಜೊತೆ ಮಾತನಾಡಿ."
+    },
+    "order": 2,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "cccc3333-3333-4333-8333-333333333333",
+    "category": "ANXIETY",
+    "title": {
+      "en": "Grounding yourself when anxiety rises",
+      "hi": "जब चिंता बढ़े तो खुद को संतुलित कैसे करें",
+      "kn": "ಆತಂಕ ಹೆಚ್ಚಾದಾಗ ನಿಮ್ಮನ್ನು ಸಮತೋಲನಗೊಳಿಸುವುದು"
+    },
+    "bodyMd": {
+      "en": "Start by naming what you feel (\"I am feeling anxious right now\"). Slow your exhale so it lasts longer than your inhale. Try the 5-4-3-2-1 grounding check around the room, step back from doomscrolling, and move your body gently with a short walk or stretch.",
+      "hi": "अपनी भावना को नाम दें (\"मुझे अभी चिंता हो रही है\")। सांस छोड़ने की गति धीमी रखें ताकि वह सांस लेने से लंबी हो। कमरे में 5-4-3-2-1 ग्राउंडिंग अभ्यास आज़माएं और थोड़ी सैर या स्ट्रेचिंग करें।",
+      "kn": "ನಿಮಗೆ ಏನು ಅನಿಸುತ್ತಿದೆ ಎಂಬುದನ್ನು ಗುರುತಿಸಿ. ಉಸಿರು ಹೊರಬಿಡುವ ಸಮಯವನ್ನು ಉಸಿರು ತೆಗೆದುಕೊಳ್ಳುವುದಕ್ಕಿಂತ ನಿಧಾನವಾಗಿ ಇರಿಸಿ. ಸುತ್ತಮುತ್ತಲಿನ 5-4-3-2-1 ವಸ್ತುಗಳನ್ನು ಗಮನಿಸುವ ಅಭ್ಯಾಸ ಮಾಡಿ ಮತ್ತು ಸಣ್ಣ ನಡಿಗೆ ಮಾಡಿ."
+    },
+    "whenToSeekHelp": {
+      "en": "Seek professional support or call a helpline if worry feels constant, overwhelming, or blocks your daily classes and relationships.",
+      "hi": "यदि चिंता लगातार बनी रहे या आपकी कक्षाओं और रिश्तों को प्रभावित करे, तो पेशेवर सहायता लें या हेल्पलाइन पर कॉल करें।",
+      "kn": "ಚಿಂತೆ ನಿರಂತರವಾಗಿದ್ದರೆ ಅಥವಾ ನಿಮ್ಮ ದೈನಂದಿನ ತರಗತಿಗಳು ಮತ್ತು ಸಂಬಂಧಗಳಿಗೆ ಅಡ್ಡಿಯಾದರೆ ವೃತ್ತಿಪರ ಸಹಾಯ ಪಡೆಯಿರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ."
+    },
+    "order": 3,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "dddd4444-4444-4444-8444-444444444444",
+    "category": "LONELINESS",
+    "title": {
+      "en": "Small steps when you feel lonely",
+      "hi": "अकेलापन महसूस होने पर छोटे कदम",
+      "kn": "ಒಂಟಿತನ ಕಾಡಿದಾಗ ಸಣ್ಣ ಹೆಜ್ಜೆಗಳು"
+    },
+    "bodyMd": {
+      "en": "Loneliness is very common on campus, even in a crowded hostel. Start with low-pressure reach-outs: send one short message to someone from home, sit in a shared study space, or try one club or hobby group. Speak kindly to yourself along the way.",
+      "hi": "भीड़भाड़ वाले हॉस्टल में भी अकेलापन आम है। हल्के कदमों से शुरुआत करें: घर के किसी व्यक्ति को छोटा संदेश भेजें, साझा अध्ययन कक्ष में बैठें या किसी एक क्लब से जुड़ें। खुद से दयालु भाषा में बात करें।",
+      "kn": "ಜನಸಂದಣಿ ಇರುವ ಹಾಸ್ಟೆಲ್‌ನಲ್ಲೂ ಒಂಟಿತನ ಸಾಮಾನ್ಯ. ಮನೆಯವರಿಗೆ ಒಂದು ಸಣ್ಣ ಸಂದೇಶ ಕಳುಹಿಸಿ, ಹಂಚಿದ ಅಧ್ಯಯನ ಸ್ಥಳದಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ ಅಥವಾ ಒಂದು ಹವ್ಯಾಸ ಗುಂಪನ್ನು ಸೇರಿ. ನಿಮ್ಮೊಂದಿಗೆ ಸೌಮ್ಯವಾಗಿ ವರ್ತಿಸಿ."
+    },
+    "whenToSeekHelp": {
+      "en": "Talk to a trusted adult, campus counsellor, or helpline if heaviness and isolation linger for weeks.",
+      "hi": "यदि भारीपन और अलगाव कई हफ्तों तक बना रहे, तो किसी भरोसेमंद वयस्क, कैंपस काउंसलर या हेल्पलाइन से बात करें।",
+      "kn": "ಭಾರವಾದ ಭಾವನೆ ಮತ್ತು ಒಂಟಿತನ ವಾರಗಳವರೆಗೆ ಮುಂದುವರಿದರೆ ನಂಬಿಕಸ್ತ ಹಿರಿಯರು, ಕ್ಯಾಂಪಸ್ ಕೌನ್ಸಿಲರ್ ಅಥವಾ ಸಹಾಯವಾಣಿಯೊಂದಿಗೆ ಮಾತನಾಡಿ."
+    },
+    "order": 4,
+    "status": "PUBLISHED"
+  }
+]

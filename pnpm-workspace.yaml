@@ -1,0 +1,10 @@
+packages:
+  - 'packages/*'
+  - 'client'
+  - 'server'
+
+allowBuilds:
+  esbuild: true
+  prisma: true
+  '@prisma/engines': true
+  '@prisma/client': true

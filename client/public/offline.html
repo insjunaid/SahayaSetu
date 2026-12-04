@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7C83F5" />
+    <title>Offline Support — SahayaSetu</title>
+    <style>
+      :root {
+        --bg: #eef0ff;
+        --bg-accent: #e6faf3;
+        --surface: rgba(255, 255, 255, 0.88);
+        --border: rgba(30, 35, 64, 0.12);
+        --ink: #1e2340;
+        --muted: #4b5276;
+        --primary: #5259c9;
+        --sos: #c93b4b;
+        --sos-bg: #fff2f4;
+        --sos-border: rgba(201, 59, 75, 0.35);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121526;
+          --bg-accent: #132229;
+          --surface: rgba(24, 29, 51, 0.9);
+          --border: rgba(238, 240, 255, 0.14);
+          --ink: #f1f3ff;
+          --muted: #b9c0e0;
+          --primary: #9da4ff;
+          --sos: #ff7b8a;
+          --sos-bg: rgba(201, 59, 75, 0.18);
+          --sos-border: rgba(255, 123, 138, 0.4);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family:
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+        color: var(--ink);
+        background: linear-gradient(135deg, var(--bg) 0%, var(--bg-accent) 100%);
+        line-height: 1.55;
+        padding: 1.25rem;
+      }
+
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+        display: grid;
+        gap: 1rem;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1.25rem;
+        padding: 1.25rem;
+        box-shadow: 0 10px 30px rgba(30, 35, 64, 0.08);
+      }
+
+      .sos-banner {
+        background: var(--sos-bg);
+        border: 1px solid var(--sos-border);
+        border-radius: 1.25rem;
+        padding: 1.15rem 1.25rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      .sos-banner h2 {
+        margin: 0 0 0.25rem;
+        font-size: 1.05rem;
+        color: var(--sos);
+      }
+
+      .sos-banner p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: var(--ink);
+      }
+
+      h1 {
+        margin: 0 0 0.4rem;
+        font-size: 1.45rem;
+        line-height: 1.25;
+      }
+
+      .muted {
+        color: var(--muted);
+        margin: 0;
+        font-size: 0.95rem;
+      }
+
+      .actions {
+        margin-top: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0.55rem 1rem;
+        border-radius: 0.85rem;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--ink);
+        font: inherit;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .btn-primary {
+        background: #5259c9;
+        color: #ffffff;
+        border-color: transparent;
+      }
+
+      .btn-sos {
+        background: #c93b4b;
+        color: #ffffff;
+        border-color: transparent;
+      }
+
+      .btn:focus-visible {
+        outline: 3px solid var(--primary);
+        outline-offset: 2px;
+      }
+
+      .helpline-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 0.85rem;
+      }
+
+      .helpline-item {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+        padding: 1rem 1.15rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      .helpline-name {
+        font-weight: 600;
+        font-size: 1rem;
+        margin: 0 0 0.2rem;
+      }
+
+      .helpline-meta {
+        font-size: 0.84rem;
+        color: var(--muted);
+        margin: 0;
+      }
+
+      footer {
+        font-size: 0.82rem;
+        color: var(--muted);
+        text-align: center;
+        padding: 0.5rem 0 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="sos-banner" aria-label="Emergency support">
+        <div>
+          <h2>Need help right now? — Emergency: 112</h2>
+          <p>Free 24/7 national emergency support across India.</p>
+        </div>
+        <a class="btn btn-sos" href="tel:112">Call 112</a>
+      </section>
+
+      <section class="card">
+        <h1>You are currently offline</h1>
+        <p class="muted">
+          SahayaSetu cannot reach the internet right now, so here are our saved official helpline
+          numbers you can call directly from your phone.
+        </p>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" onclick="window.location.reload()">
+            Try loading page again
+          </button>
+          <a class="btn" href="/">Go to SahayaSetu home</a>
+        </div>
+      </section>
+
+      <section aria-label="Saved helpline numbers">
+        <ul class="helpline-list">
+          <li class="helpline-item">
+            <div>
+              <p class="helpline-name">Tele-MANAS (Govt. of India)</p>
+              <p class="helpline-meta">
+                14416 / 1800-891-4416 · 24/7 · Free, confidential tele-mental health · Last
+                verified: 2026-12-03 (MoHFW)
+              </p>
+            </div>
+            <a class="btn btn-primary" href="tel:14416">Call 14416</a>
+          </li>
+          <li class="helpline-item">
+            <div>
+              <p class="helpline-name">KIRAN (MoSJE)</p>
+              <p class="helpline-meta">
+                1800-599-0019 · 24/7 · Toll-free counselling helpline · Last verified: 2026-12-03
+                (MoSJE)
+              </p>
+            </div>
+            <a class="btn btn-primary" href="tel:18005990019">Call 1800-599-0019</a>
+          </li>
+          <li class="helpline-item">
+            <div>
+              <p class="helpline-name">CHILDLINE</p>
+              <p class="helpline-meta">
+                1098 · 24/7 · Support for children and youth up to 18 · Last verified: 2026-12-03
+              </p>
+            </div>
+            <a class="btn btn-primary" href="tel:1098">Call 1098</a>
+          </li>
+          <li class="helpline-item">
+            <div>
+              <p class="helpline-name">Women Helpline</p>
+              <p class="helpline-meta">
+                181 · 24/7 · Support and crisis assistance for women · Last verified: 2026-12-03
+                (MWCD)
+              </p>
+            </div>
+            <a class="btn btn-primary" href="tel:181">Call 181</a>
+          </li>
+        </ul>
+      </section>
+
+      <footer>
+        This website shares information and support options. It is not a replacement for
+        professional medical or mental health care. In an emergency, call 112.
+      </footer>
+    </main>
+  </body>
+</html>

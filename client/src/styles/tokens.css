@@ -1,0 +1,78 @@
+:root {
+  /* Calm pastel gradient background */
+  --bg-from: #eef0ff;
+  --bg-via: #e6f7f1;
+  --bg-to: #e3f2fd;
+
+  /* Glass & fallback surfaces */
+  --surface: rgba(255, 255, 255, 0.55);
+  --surface-solid: #f7f8ff;
+  --surface-elevated: rgba(255, 255, 255, 0.82);
+  --border: rgba(255, 255, 255, 0.7);
+  --border-subtle: rgba(31, 35, 64, 0.1);
+
+  /* Typography colors (WCAG AA >= 4.5:1 on light surfaces) */
+  --text: #1f2340;
+  --text-muted: #52577a;
+
+  /* Brand & calm accents */
+  --primary: #7c83f5;
+  --primary-strong: #4b52c7;
+  --primary-hover: #3f46b5;
+  --primary-foreground: #ffffff;
+  --accent-mint: #6fd3b1;
+  --accent-sky: #7cc4f2;
+
+  /* Status & SOS */
+  --sos: #d13438;
+  --sos-bright: #e5484d;
+  --sos-hover: #b8282c;
+  --sos-foreground: #ffffff;
+  --success: #1f7a5c;
+  --warning: #9a5b13;
+
+  /* Radii & Shadows */
+  --radius-card: 24px;
+  --radius-button: 16px;
+  --radius-chip: 999px;
+  --shadow-glass: 0 8px 32px rgba(31, 35, 64, 0.08);
+  --shadow-card-hover: 0 14px 40px rgba(31, 35, 64, 0.12);
+
+  /* Fonts */
+  --font-sans:
+    'Inter', 'Noto Sans Devanagari', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+  --font-heading:
+    'Poppins', 'Inter', 'Noto Sans Devanagari', 'Noto Sans Kannada', system-ui, sans-serif;
+}
+
+.dark {
+  --bg-from: #12142b;
+  --bg-via: #14231f;
+  --bg-to: #0f1e2e;
+
+  --surface: rgba(30, 34, 66, 0.55);
+  --surface-solid: #1e2242;
+  --surface-elevated: rgba(30, 34, 66, 0.85);
+  --border: rgba(255, 255, 255, 0.14);
+  --border-subtle: rgba(238, 240, 255, 0.14);
+
+  --text: #eef0ff;
+  --text-muted: #a3a8cc;
+
+  --primary: #8f96ff;
+  --primary-strong: #9fa5ff;
+  --primary-hover: #b1b6ff;
+  --primary-foreground: #12142b;
+  --accent-mint: #6fd3b1;
+  --accent-sky: #7cc4f2;
+
+  --sos: #d13438;
+  --sos-bright: #e5484d;
+  --sos-hover: #b8282c;
+  --sos-foreground: #ffffff;
+  --success: #6fd3b1;
+  --warning: #f2c078;
+
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --shadow-card-hover: 0 14px 40px rgba(0, 0, 0, 0.45);
+}

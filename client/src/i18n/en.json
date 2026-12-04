@@ -1,0 +1,444 @@
+{
+  "common": {
+    "appName": "SahayaSetu",
+    "tagline": "Calm, anonymous mental health support for students in India",
+    "disclaimer": "Not a replacement for professional help.",
+    "emergencyStrip": "In emergency call 112",
+    "dismissEmergencyStrip": "Dismiss top emergency banner",
+    "skipToContent": "Skip to main content",
+    "close": "Close",
+    "clear": "Clear",
+    "offline": {
+      "badge": "Offline — showing saved numbers (last updated {{date}})"
+    },
+    "pwa": {
+      "updateAvailable": "New version available — refresh to update.",
+      "refresh": "Refresh"
+    },
+    "nav": {
+      "primaryAria": "Main navigation",
+      "mobileAria": "Mobile navigation",
+      "home": "Home",
+      "helplines": "Helplines",
+      "breathe": "Breathe",
+      "mood": "Mood",
+      "learn": "Learn",
+      "tips": "Tips",
+      "settings": "Settings",
+      "about": "About",
+      "privacy": "Privacy"
+    },
+    "pages": {
+      "home": {
+        "title": "Welcome to SahayaSetu",
+        "subtitle": "Take your time. You are not alone."
+      },
+      "helplines": {
+        "title": "Verified Helplines",
+        "subtitle": "Official, verified support numbers across India."
+      },
+      "breathe": {
+        "title": "Breathing Space",
+        "subtitle": "Pause for a gentle breath."
+      },
+      "mood": {
+        "title": "Mood Check-in",
+        "subtitle": "Private on your device — never leaves your browser."
+      },
+      "tips": {
+        "title": "Self-Help Tips",
+        "subtitle": "Gentle ideas for exam stress, sleep, anxiety, and loneliness."
+      },
+      "learn": {
+        "title": "Learn Without Judgement",
+        "subtitle": "Myths vs facts, real stories, and supporting a friend."
+      },
+      "settings": {
+        "title": "Settings",
+        "subtitle": "Customize language, theme, motion, and local data."
+      },
+      "about": {
+        "title": "About SahayaSetu",
+        "subtitle": "Built to make verified help easy and stigma-free to reach."
+      },
+      "privacy": {
+        "title": "Privacy Promise",
+        "subtitle": "Anonymous by design. Mood entries stay on your device."
+      },
+      "admin": {
+        "title": "Admin Portal",
+        "subtitle": "Manage and verify directory entries."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "subtitle": "Let us guide you back to a calm space.",
+        "backHome": "Back to home"
+      }
+    }
+  },
+  "sos": {
+    "button": "SOS",
+    "openAria": "Open emergency SOS support options",
+    "title": "Immediate support",
+    "lead": "If you are in immediate danger, call 112.",
+    "call112": "Call 112 (Emergency)",
+    "call112Sub": "Police, ambulance, and national emergency response",
+    "callTeleManas": "Call Tele-MANAS 14416",
+    "callTeleManasSub": "Free, 24/7 national mental health helpline (Govt. of India)",
+    "breatheLink": "Breathe with me",
+    "allHelplinesLink": "View all verified helplines"
+  },
+  "helplines": {
+    "title": "Verified Helplines",
+    "subtitle": "Confidential support numbers from official sources across India. You are not alone.",
+    "fallbackNotice": "Showing saved directory snapshot. Some numbers are pending final verification against official sources.",
+    "call": "Call {{number}}",
+    "copy": "Copy number",
+    "copiedToast": "Copied {{number}} to clipboard",
+    "copyFailedToast": "Could not copy automatically. Number: {{number}}",
+    "altNumber": "Alt: {{number}}",
+    "alwaysOpen": "24/7",
+    "verifiedLabel": "Last verified: {{date}}",
+    "staleBadge": "Needs re-verification (>180 days)",
+    "needsReviewBadge": "Verify via official source",
+    "sourceLink": "Official source",
+    "operatedBy": "Operated by {{org}}",
+    "reportButton": "Report issue",
+    "reportTitle": "Report a helpline issue (anonymous)",
+    "reportSubtitle": "Let the review team know if this number is disconnected or hours changed. No personal data is sent or stored.",
+    "reportReasonLabel": "What happened?",
+    "reportReasonPlaceholder": "e.g., Number did not connect or hours updated",
+    "reportSubmit": "Send anonymous report",
+    "reportSentToast": "Thank you — anonymous report sent for review.",
+    "reportFailedToast": "Could not submit report right now. Please try again later.",
+    "allIndia": "All India",
+    "statesLabel": "Coverage",
+    "languagesLabel": "Languages",
+    "categories": {
+      "GENERAL": "General",
+      "STUDENT": "Student",
+      "SUICIDE_PREVENTION": "Suicide prevention",
+      "WOMEN": "Women",
+      "CHILD": "Child",
+      "SUBSTANCE": "Substance",
+      "ELDERLY": "Elderly",
+      "EMERGENCY": "Emergency"
+    },
+    "languageNames": {
+      "en": "English",
+      "hi": "Hindi",
+      "kn": "Kannada",
+      "ta": "Tamil",
+      "te": "Telugu",
+      "ml": "Malayalam",
+      "bn": "Bengali",
+      "mr": "Marathi"
+    },
+    "emptyTitle": "No matching helplines found",
+    "emptyBody": "Try clearing a filter, or reach out directly to Tele-MANAS (14416) or Emergency 112.",
+    "filters": {
+      "searchLabel": "Search helplines",
+      "searchPlaceholder": "Search by name, number, or topic...",
+      "clearSearch": "Clear search",
+      "stateLabel": "State / UT",
+      "categoryLabel": "Category",
+      "allCategories": "All categories",
+      "languageLabel": "Language",
+      "allLanguages": "All",
+      "only247": "24/7 only",
+      "clearAll": "Clear filters",
+      "resultCount_one": "{{count}} helpline shown",
+      "resultCount_other": "{{count}} helplines shown"
+    },
+    "quick": {
+      "title": "Quick-access helplines",
+      "subtitle": "Direct, confidential numbers you can call right away.",
+      "viewAll": "View all helplines"
+    }
+  },
+  "breathe": {
+    "title": "Breathing Space",
+    "subtitle": "Take a quiet minute. Follow a gentle rhythm at your own pace.",
+    "presetsLabel": "Breathing rhythm",
+    "presets": {
+      "calm-4-6": {
+        "name": "Calm 4-6",
+        "summary": "4s inhale · 6s exhale"
+      },
+      "box-4-4-4-4": {
+        "name": "Box 4-4-4-4",
+        "summary": "4s inhale · 4s hold · 4s exhale · 4s rest"
+      },
+      "4-7-8": {
+        "name": "4-7-8 Relax",
+        "summary": "4s inhale · 7s hold · 8s exhale"
+      }
+    },
+    "phases": {
+      "ready": "Ready when you are",
+      "inhale": "Breathe in gently",
+      "holdIn": "Hold softly",
+      "exhale": "Breathe out slowly",
+      "holdOut": "Rest before the next breath"
+    },
+    "secondsLeft": "{{seconds}}s",
+    "cycles": "Cycles completed: {{count}}",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "reset": "Reset",
+    "hapticLabel": "Gentle vibration cue on phase change",
+    "hapticUnsupported": "Vibration is not available on this device/browser.",
+    "progressAria": "Current breathing phase progress",
+    "supportHint": "If distress feels overwhelming, verified helplines are always a tap away."
+  },
+  "mood": {
+    "title": "Daily Mood Check-in",
+    "subtitle": "Notice how today feels. Everything stays privately on this device.",
+    "privacyBanner": "Private by design: mood check-ins are stored only in your browser (IndexedDB) and never sent to any server.",
+    "form": {
+      "prompt": "How are you feeling right now?",
+      "tagsLabel": "What is on your mind? (optional)",
+      "noteLabel": "Short note (optional)",
+      "notePlaceholder": "A few words for yourself...",
+      "save": "Save check-in",
+      "savedToast": "Check-in saved on this device",
+      "selectMoodHint": "Choose one of the 5 feelings above to save."
+    },
+    "levels": {
+      "1": "Very heavy",
+      "2": "Low",
+      "3": "Okay",
+      "4": "Good",
+      "5": "Steady"
+    },
+    "tags": {
+      "exam": "Exams",
+      "sleep": "Sleep",
+      "family": "Family",
+      "friends": "Friends",
+      "study": "Studies",
+      "health": "Health",
+      "other": "Other"
+    },
+    "history": {
+      "title": "Your check-ins",
+      "empty": "No check-ins yet. Tap a feeling above whenever you are ready.",
+      "export": "Export JSON",
+      "exportedToast": "Exported mood check-ins as JSON",
+      "deleteAll": "Delete all",
+      "deleteConfirmTitle": "Delete all mood check-ins?",
+      "deleteConfirmBody": "This permanently removes all saved mood entries and notes from this browser. This cannot be undone.",
+      "confirmDeleteAll": "Yes, delete all",
+      "cancel": "Cancel",
+      "deletedAllToast": "All mood entries deleted from this device",
+      "deleteEntryAria": "Delete entry from {{date}}"
+    },
+    "graph": {
+      "title": "Mood rhythm",
+      "days7": "7 days",
+      "days30": "30 days",
+      "streak_one": "Checked in {{count}} day in a row",
+      "streak_other": "Checked in {{count}} days in a row",
+      "noStreak": "Check in whenever it helps — no pressure",
+      "empty": "Your gentle mood timeline will appear here after your first check-in.",
+      "chartAria": "Mood check-in timeline over the last {{days}} days"
+    },
+    "supportCard": {
+      "title": "It might help to talk to someone",
+      "body": "You have had a few heavy days lately. You do not have to carry that alone — here are calm, confidential helplines if you feel like talking.",
+      "helplinesLink": "Explore verified helplines",
+      "breatheLink": "Take a breathing pause"
+    }
+  },
+  "tips": {
+    "title": "Self-Help Tips",
+    "subtitle": "Short, practical ideas for everyday student stress, sleep, anxiety, and loneliness.",
+    "allCategories": "All topics",
+    "categories": {
+      "EXAM_STRESS": "Exam stress",
+      "SLEEP": "Sleep",
+      "ANXIETY": "Anxiety",
+      "LONELINESS": "Loneliness",
+      "GENERAL": "General"
+    },
+    "whenToSeekHelp": "When to seek help",
+    "tryBreathe": "Try a breathing pause",
+    "findHelpline": "Find a verified helpline"
+  },
+  "learn": {
+    "tabsAria": "Awareness sections",
+    "tabs": {
+      "myths": "Myths vs Facts",
+      "stories": "Stories",
+      "support": "Support a Friend",
+      "tips": "Tips"
+    },
+    "myths": {
+      "title": "Myth vs Fact",
+      "subtitle": "Gentle, evidence-backed truths to replace stigma. Tap or press Enter on any card to reveal the fact.",
+      "mythBadge": "Myth",
+      "factBadge": "Fact",
+      "flipToFact": "Reveal fact",
+      "flipToMyth": "Show myth",
+      "share": "Copy to share",
+      "sharedToast": "Copied myth & fact to clipboard",
+      "shareFailedToast": "Could not copy automatically.",
+      "source": "Source"
+    },
+    "stories": {
+      "title": "Coping & Help-Seeking Stories",
+      "subtitle": "Short composite student stories (names changed), reviewed for safe messaging.",
+      "compositeNote": "Note: These are fictional-composite stories illustrating common student experiences and ways of reaching out for support.",
+      "contentWarningBadge": "Content warning",
+      "contentWarningPrompt": "This story mentions heavy feelings around exhaustion and isolation. Open it only when you feel ready.",
+      "revealStory": "Read story",
+      "hideStory": "Hide story",
+      "reviewedBy": "Reviewed by {{reviewer}}"
+    },
+    "support": {
+      "title": "How to Support a Friend",
+      "subtitle": "You do not need to have all the answers. Calm presence and listening matter deeply.",
+      "stepLabel": "Step {{number}}",
+      "steps": {
+        "notice": {
+          "title": "Notice changes",
+          "body": "Quietly pay attention if a friend pulls away, sleeps much less or more, or seems unusually overwhelmed."
+        },
+        "ask": {
+          "title": "Start gently",
+          "body": "Open with calm, caring words like: \"I've noticed things seem heavy lately — how are you doing?\""
+        },
+        "listen": {
+          "title": "Listen without fixing",
+          "body": "Give them space to talk at their own pace without rushing to judge or solve everything immediately."
+        },
+        "thank": {
+          "title": "Say \"thank you for telling me\"",
+          "body": "Opening up takes courage. Letting them know you appreciate their trust reduces isolation."
+        },
+        "encourage": {
+          "title": "Encourage professional help",
+          "body": "Offer to look up a verified helpline together or walk with them to a campus counsellor."
+        },
+        "emergency": {
+          "title": "When to call 112",
+          "body": "If someone is in immediate danger or at risk of self-harm, stay with them if safe and call 112 right away."
+        },
+        "secrets": {
+          "title": "Don't promise to keep dangerous secrets",
+          "body": "Your friend's safety always comes before secrecy. Reach out to a trusted adult, warden, or 112 if they are unsafe."
+        },
+        "selfCare": {
+          "title": "Look after yourself too",
+          "body": "Supporting a friend can feel heavy. Take breaks, talk to someone you trust, and protect your own rest."
+        }
+      },
+      "quickHelpTitle": "Need help deciding what to do right now?",
+      "quickHelpBody": "You can call Tele-MANAS (14416) or Emergency 112 together with your friend, or browse verified numbers."
+    },
+    "dailyQuote": {
+      "label": "Daily gentle reminder"
+    },
+    "mythOfTheDay": {
+      "label": "Myth of the day",
+      "exploreAll": "Explore all myths"
+    }
+  },
+  "dashboard": {
+    "greetingMorning": "Good morning — take your time.",
+    "greetingAfternoon": "Good afternoon — you are not alone.",
+    "greetingEvening": "Good evening — pause and breathe gently.",
+    "anonymousPill": "100% anonymous · no sign-up · no tracking",
+    "subtitle": "Calm, verified student mental health support and private self-help tools.",
+    "findHelplineCta": "Find a helpline",
+    "checkInMoodCta": "Mood check-in",
+    "breatheCard": {
+      "title": "Take a 1-minute breathing pause",
+      "body": "Follow a gentle 4-6 rhythm or box breathing whenever stress feels loud.",
+      "cta": "Open breathing space"
+    },
+    "moreToolsTitle": "Explore awareness & tips"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize language, appearance, motion, and on-device data.",
+    "theme": {
+      "label": "Theme",
+      "toggleAria": "Switch theme (current: {{mode}})",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "language": {
+      "label": "Language",
+      "aria": "Select language",
+      "en": "English",
+      "hi": "हिन्दी",
+      "kn": "ಕನ್ನಡ"
+    },
+    "motion": {
+      "label": "Animation & motion",
+      "description": "Reduce animations across transitions and the breathing circle.",
+      "system": "System",
+      "reduce": "Reduced",
+      "no-preference": "Full"
+    },
+    "data": {
+      "title": "Local data on this device",
+      "description": "Clears saved mood check-ins (IndexedDB) and resets language, theme, and motion preferences in this browser.",
+      "clearButton": "Clear all local data",
+      "confirmTitle": "Clear all local data?",
+      "confirmBody": "This permanently removes all mood check-ins and resets preferences stored in this browser.",
+      "confirmAction": "Yes, clear everything",
+      "cancel": "Cancel",
+      "clearedToast": "All local data cleared from this device"
+    },
+    "linksTitle": "Information & trust",
+    "about": {
+      "title": "About SahayaSetu",
+      "subtitle": "A calm, anonymous student mental health helpline directory and self-help website for India.",
+      "missionTitle": "Why this website exists",
+      "missionBody": "Many students face exam pressure, anxiety, sleep struggles, or loneliness without knowing who to call or which numbers to trust. SahayaSetu brings official-source helplines, private on-device self-help tools, and stigma-free guides together in one quiet space.",
+      "verificationTitle": "Verified-only helpline policy",
+      "verificationBody": "We never invent numbers. Every helpline displays its official source link and the date it was last checked. Numbers older than 180 days show a re-verification reminder.",
+      "disclaimerTitle": "Important medical disclaimer",
+      "disclaimerBody": "This website shares information and support options. It is not a replacement for professional medical or mental health care. In an emergency, call 112."
+    },
+    "privacy": {
+      "title": "Privacy Promise",
+      "subtitle": "Anonymous by design, aligned with India's Digital Personal Data Protection (DPDP) principles.",
+      "points": {
+        "noAccountTitle": "Zero accounts, zero tracking",
+        "noAccountBody": "Students never sign up or share their name, email, or phone number. We do not use third-party analytics, ads, tracking pixels, or external font CDNs.",
+        "onDeviceTitle": "Mood entries never leave your device",
+        "onDeviceBody": "Your mood check-ins and notes are stored only inside your browser's IndexedDB. You can export them as JSON or delete them permanently at any time.",
+        "minimizationTitle": "Data minimisation & purpose limitation",
+        "minimizationBody": "Public pages only fetch directory and awareness content. No user session cookies are set; only the restricted admin portal uses an httpOnly session cookie."
+      },
+      "manageCta": "Manage or clear local data"
+    }
+  },
+  "admin": {
+    "title": "Admin verification portal",
+    "subtitle": "Restricted portal for verifying helplines and educational content. No public user accounts exist.",
+    "login": {
+      "title": "Team sign in",
+      "subtitle": "Sign in with your assigned editor or administrator account.",
+      "emailLabel": "Email address",
+      "passwordLabel": "Password",
+      "submit": "Sign in",
+      "submitting": "Signing in…",
+      "genericError": "Unable to sign in right now. Please check your credentials and try again.",
+      "signedInToast": "Signed in to admin portal"
+    },
+    "session": {
+      "signedInAs": "Signed in as {{email}}",
+      "roleLabel": "Role: {{role}}",
+      "logout": "Sign out",
+      "signedOutToast": "Signed out of admin portal",
+      "workspaceTitle": "Verification workspace ready",
+      "workspaceBody": "Directory moderation, content publishing, stale-date checks (>180 days), and audit logs are scoped to verified team roles (ADMIN / EDITOR)."
+    }
+  }
+}

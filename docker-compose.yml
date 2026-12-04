@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: sahayasetu-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sahayasetu
+      POSTGRES_PASSWORD: sahayasetu_dev_password
+      POSTGRES_DB: sahayasetu
+    ports:
+      - '5432:5432'
+    volumes:
+      - sahayasetu_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U sahayasetu -d sahayasetu']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  sahayasetu_pgdata:
